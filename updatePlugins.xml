@@ -1,7 +1,7 @@
 <plugins>
   <plugin id="com.snowdango.asuna"
-          url="https://github.com/snowdango/asuna-dist/releases/download/v26.12.39/asuna-26.12.39.zip"
-          version="26.12.39">
+          url="https://github.com/snowdango/asuna-dist/releases/download/v26.12.40/asuna-26.12.40.zip"
+          version="26.12.40">
     <name>Asuna</name>
     <idea-version since-build="242"/>
   </plugin>
